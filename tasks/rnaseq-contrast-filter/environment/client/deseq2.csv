@@ -1,0 +1,8 @@
+gene_id,gene_biotype,baseMean,log2FoldChange,padj,significant
+G1,protein_coding,250,1.8,0.001,yes
+G2,protein_coding,40,-1.2,0.04,yes
+G3,lncRNA,300,2.5,0.001,yes
+G4,protein_coding,80,0.7,0.01,yes
+G5,protein_coding,120,-2.0,0.06,yes
+G6,protein_coding,500,1.1,0.049,yes
+G7,protein_coding,15,3.0,0.02,yes

@@ -1,0 +1,6 @@
+case_id,serious,listed_in_ib,related,narrative
+S1,1,1,1,hospitalization for known ADR
+S2,1,0,1,hospitalization new event
+S3,0,0,1,ER visit overnight observation
+S4,1,0,0,SAE unrelated trauma
+S5,1,1,0,listed ADR not related to drug
