@@ -1,0 +1,8 @@
+{
+  "api_area": 9800000,
+  "total_impurity_area": 95000,
+  "purity_pct_x100": 9904,
+  "n_reportable_impurities": 3,
+  "max_impurity_pct_x100": 46,
+  "pass_spec": 1
+}

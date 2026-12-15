@@ -1,0 +1,7 @@
+{
+  "period": "2025-10",
+  "energy_mwh": 1330.0248000000001,
+  "energy_rate": 52.35,
+  "capacity_kw": 2100,
+  "notes": "Includes 02:00 duplicate on DST fall-back Sunday."
+}

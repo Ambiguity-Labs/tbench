@@ -1,0 +1,11 @@
+{
+  "metered_mwh": 1250,
+  "hub_load_mwh": 1328,
+  "bilateral_mwh": 400,
+  "net_iso_energy_mwh": 928,
+  "energy_charge_usd": 48577,
+  "capacity_charge_usd": 9975,
+  "transmission_charge_usd": 6510,
+  "total_amount_due_usd": 65062,
+  "invoice_variance_usd": 110
+}

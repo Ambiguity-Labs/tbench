@@ -1,0 +1,8 @@
+{
+  "claim_lines": 3,
+  "bottles_3126": 3,
+  "packs_0687": 1,
+  "expected_invoice_usd": 286,
+  "claim_amount_usd": 290,
+  "variance_usd": 4
+}

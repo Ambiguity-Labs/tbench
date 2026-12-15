@@ -1,0 +1,10 @@
+{
+  "distance_km": 12.0,
+  "freq_ghz": 18.0,
+  "tx_dbm": 30.0,
+  "tx_ant_dbi": 38.0,
+  "rx_ant_dbi": 38.0,
+  "rain_loss_db": 3.0,
+  "connector_loss_db": 1.5,
+  "rx_sensitivity_dbm": -70.0
+}

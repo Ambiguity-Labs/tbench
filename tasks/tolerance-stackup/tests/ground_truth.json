@@ -1,0 +1,7 @@
+{
+  "nominal_gap_um": 200,
+  "wc_tol_um": 190,
+  "gap_min_um": 10,
+  "gap_max_um": 390,
+  "interference_risk": 0
+}

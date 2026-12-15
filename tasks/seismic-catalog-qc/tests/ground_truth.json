@@ -1,0 +1,8 @@
+{
+  "n_input_events": 3,
+  "n_kept_events": 2,
+  "n_rejected_sparse": 1,
+  "mean_ml_x100": 65,
+  "max_ml_x100": 75,
+  "min_ml_x100": 56
+}
