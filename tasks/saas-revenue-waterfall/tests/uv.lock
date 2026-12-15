@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.13.*"
 
 [[package]]
@@ -316,17 +316,6 @@ sdist = { url = "https://files.pythonhosted.org/packages/e7/33/3b1ac1a7633631082
 wheels = [
     { url = "https://files.pythonhosted.org/packages/23/2f/e93d062dabb5137d3979e1f71ff7567e57d8767154af96e0459555899b72/harbor_rewardkit-0.2.4-py3-none-any.whl", hash = "sha256:ff715e9f921e448d5b9e607433a87c1ebb7914191c8334330eecfb99f1b15c59", size = 78812, upload-time = "2026-11-01T20:33:46.135Z" },
 ]
-
-[[package]]
-name = "heat-pump-warranty-verifier"
-version = "0.0.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "harbor-rewardkit" },
-]
-
-[package.metadata]
-requires-dist = [{ name = "harbor-rewardkit", specifier = "==0.2.4" }]
 
 [[package]]
 name = "hf-xet"
@@ -837,6 +826,17 @@ sdist = { url = "https://files.pythonhosted.org/packages/49/c5/0a5ce655109cb96b8
 wheels = [
     { url = "https://files.pythonhosted.org/packages/e2/a4/88f9e10498759121060b8050a1554753dfc04df39bbbcc7aad9ecc8d9440/s3transfer-0.19.3-py3-none-any.whl", hash = "sha256:24eb7535804306355e31c952a90022bf5b2f9d760f9a11062c7493a217c08553", size = 90252, upload-time = "2026-10-19T19:19:48.309Z" },
 ]
+
+[[package]]
+name = "saas-revenue-waterfall-verifier"
+version = "0.0.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "harbor-rewardkit" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "harbor-rewardkit", specifier = "==0.2.4" }]
 
 [[package]]
 name = "six"

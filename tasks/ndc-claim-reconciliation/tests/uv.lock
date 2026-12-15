@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.13.*"
 
 [[package]]
@@ -318,17 +318,6 @@ wheels = [
 ]
 
 [[package]]
-name = "heat-pump-warranty-verifier"
-version = "0.0.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "harbor-rewardkit" },
-]
-
-[package.metadata]
-requires-dist = [{ name = "harbor-rewardkit", specifier = "==0.2.4" }]
-
-[[package]]
 name = "hf-xet"
 version = "1.7.0"
 source = { registry = "https://pypi.org/simple" }
@@ -601,6 +590,17 @@ wheels = [
     { url = "https://files.pythonhosted.org/packages/35/d5/e9a8600d3868e3fdc4a4be1d15e594048508511c0398423df0ed18c11b5a/multidict-7.1.0-cp313-cp313-win_arm64.whl", hash = "sha256:aeba2c750102051aa51e087c2ccbc79f2724a41c94168f8731e36f54c453551a", size = 92039, upload-time = "2026-10-09T20:28:23.464Z" },
     { url = "https://files.pythonhosted.org/packages/d0/86/a3de309c5e28ee85b314d0e3ba0e0dea6fd361c313322a05e67be4656e1e/multidict-7.1.0-py3-none-any.whl", hash = "sha256:d9ef29cfd98e17085b4f91bba8fa1570bec6787d5c52ce653ed33a58785585d0", size = 28087, upload-time = "2026-10-09T20:31:35.945Z" },
 ]
+
+[[package]]
+name = "ndc-claim-reconciliation-verifier"
+version = "0.0.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "harbor-rewardkit" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "harbor-rewardkit", specifier = "==0.2.4" }]
 
 [[package]]
 name = "openai"

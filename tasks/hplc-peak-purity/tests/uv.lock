@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = "==3.13.*"
 
 [[package]]
@@ -318,17 +318,6 @@ wheels = [
 ]
 
 [[package]]
-name = "heat-pump-warranty-verifier"
-version = "0.0.0"
-source = { virtual = "." }
-dependencies = [
-    { name = "harbor-rewardkit" },
-]
-
-[package.metadata]
-requires-dist = [{ name = "harbor-rewardkit", specifier = "==0.2.4" }]
-
-[[package]]
 name = "hf-xet"
 version = "1.7.0"
 source = { registry = "https://pypi.org/simple" }
@@ -352,6 +341,17 @@ sdist = { url = "https://files.pythonhosted.org/packages/26/5b/fcabf6028144a8723
 wheels = [
     { url = "https://files.pythonhosted.org/packages/71/b4/4a9fcfb2aef6ba44d9073ecd301443aa00b3dac95de5619f2a7de7ec8a91/hpack-4.2.0-py3-none-any.whl", hash = "sha256:858ac0b02280fa582b5080d68db0899c62a80375e0e5413a74970c5e518b6986", size = 34246, upload-time = "2026-06-23T18:34:45.472Z" },
 ]
+
+[[package]]
+name = "hplc-peak-purity-verifier"
+version = "0.0.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "harbor-rewardkit" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "harbor-rewardkit", specifier = "==0.2.4" }]
 
 [[package]]
 name = "httpcore"
