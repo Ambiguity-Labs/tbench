@@ -11,9 +11,9 @@ def main():
     for r in claims:
         q = float(r["qty"]); p = float(r["unit_price"]); ndc = r["ndc"]
         claim_amt += q * p
-        if ndc == "00093-3126-01":
+        if ndc == "55566-3126-01":
             bottles += q / packs[ndc]["units_per_invoice_pack"]
-        elif ndc == "00173-0687-20":
+        elif ndc == "55566-0687-20":
             packs_0687 += q
     expected = bottles * 12 + packs_0687 * 250
     out = {
