@@ -1,10 +1,10 @@
 {
-  "00093-3126-01": {
+  "55566-3126-01": {
     "unit": "tablet",
     "units_per_invoice_pack": 30,
     "invoice_unit": "bottle"
   },
-  "00173-0687-20": {
+  "55566-0687-20": {
     "unit": "pack",
     "units_per_invoice_pack": 1,
     "invoice_unit": "pack"

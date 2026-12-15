@@ -1,7 +1,7 @@
 {
-  "n_cases": 5,
-  "n_serious": 4,
-  "n_susar": 1,
+  "n_cases": 8,
+  "n_serious": 6,
+  "n_susar": 3,
   "n_expected_serious": 2,
-  "expedited_report_required": 1
+  "expedited_report_required": 3
 }

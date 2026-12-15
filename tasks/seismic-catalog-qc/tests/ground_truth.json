@@ -1,8 +1,8 @@
 {
-  "n_input_events": 3,
-  "n_kept_events": 2,
-  "n_rejected_sparse": 1,
-  "mean_ml_x100": 65,
-  "max_ml_x100": 75,
-  "min_ml_x100": 56
+  "n_input_events": 8,
+  "n_kept_events": 5,
+  "n_rejected_sparse": 3,
+  "mean_ml_x100": 81,
+  "max_ml_x100": 92,
+  "min_ml_x100": 74
 }
