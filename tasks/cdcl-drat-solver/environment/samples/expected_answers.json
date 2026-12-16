@@ -1,0 +1,12 @@
+{
+ "miter_w6": "UNSAT",
+ "miter_w6_bug": "SAT",
+ "php_6_5": "UNSAT",
+ "col3_planted_60": "SAT",
+ "mycielski4_k3": "UNSAT",
+ "bmc_counter5_reach20_k18": "UNSAT",
+ "tseitin_torus_3x4": "UNSAT",
+ "rand3_n120_00": "UNSAT",
+ "rand3_n120_01": "SAT",
+ "quirky_format": "SAT"
+}

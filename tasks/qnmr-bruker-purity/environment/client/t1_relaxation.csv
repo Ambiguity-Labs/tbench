@@ -1,0 +1,11 @@
+# Inversion-recovery T1 results from the method-validation sample (same solvent, 298 K, 400 MHz)
+compound,approx_shift_ppm,assignment,T1_s
+maleic acid,6.26,CH=CH (2H),1.9
+ibuprofen,12.2,COOH (1H),0.9
+ibuprofen,7.20,aromatic (2H),4.6
+ibuprofen,7.10,aromatic (2H),4.6
+ibuprofen,3.62,CH (1H),2.9
+ibuprofen,2.40,CH2 (2H),1.6
+ibuprofen,1.80,CH (1H),2.0
+ibuprofen,1.34,CH3 (3H),1.2
+ibuprofen,0.85,2x CH3 (6H),1.1

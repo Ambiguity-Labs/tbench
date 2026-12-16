@@ -1,0 +1,45 @@
+##TITLE= Parameter file, TopSpin 4.4.0
+##JCAMPDX= 5.0
+##DATATYPE= Parameter Values
+##NPOINTS= 1
+##ORIGIN= Bruker BioSpin GmbH
+##OWNER= qnmr
+$$ 2026/11/24 16:41:07.418 (UTC+1)  qnmr
+$$ /opt/topspin4.4.0/data/qnmr/nmr/IBU-2611-A/10/acqus
+##$AQ_mod= 3
+##$BF1= 400.13
+##$BYTORDA= 0
+##$CNST= (0..63)
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$D= (0..63)
+0 10.0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$DATE= 1795966867
+##$DE= 6.5
+##$DECIM= 2433
+##$DIGMOD= 1
+##$DIGTYP= 12
+##$DQDMODE= 0
+##$DS= 4
+##$DSPFIRM= 0
+##$DSPFVS= 20
+##$DTYPA= 0
+##$EXP= <zg 90 qNMR>
+##$GRPDLY= 67.98704
+##$INSTRUM= <spect>
+##$NS= 16
+##$NUC1= <1H>
+##$O1= 2470.802750
+##$P= (0..63)
+0 13.25 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+##$PULPROG= <zg>
+##$RG= 18
+##$SFO1= 400.1324708027
+##$SOLVENT= <DMSO>
+##$SW= 20.5524
+##$SW_h= 8223.6318120000
+##$TD= 65536
+##$TE= 298.1
+##END=

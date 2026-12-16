@@ -1,0 +1,3 @@
+CERTIFICATE OF ANALYSIS (extract) — Maleic acid, qNMR internal standard CRM
+Certified purity (mass fraction): 99.94 %   expanded uncertainty U (k=2): 0.12 %
+1H NMR (DMSO-d6): single resonance, 2H, delta approx. 6.26 ppm.

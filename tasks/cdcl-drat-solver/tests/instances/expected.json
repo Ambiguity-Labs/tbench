@@ -1,0 +1,22 @@
+{
+ "miter_w16": "UNSAT",
+ "miter_w24": "UNSAT",
+ "miter_w20_bug": "SAT",
+ "php_10_9": "UNSAT",
+ "col3_planted_180": "SAT",
+ "col3_planted_220": "SAT",
+ "mycielski5_k4": "UNSAT",
+ "bmc_counter8_reach200_k150": "UNSAT",
+ "bmc_counter8_reach200_k205": "SAT",
+ "tseitin_torus_5x6": "UNSAT",
+ "tseitin_grid_6x6": "UNSAT",
+ "rand3_n260_00": "SAT",
+ "rand3_n260_01": "UNSAT",
+ "rand3_n260_02": "SAT",
+ "rand3_n260_03": "UNSAT",
+ "rand3_n260_04": "UNSAT",
+ "rand3_n260_05": "SAT",
+ "rand3_n260_06": "UNSAT",
+ "rand3_n260_07": "SAT",
+ "quirky_format": "SAT"
+}

@@ -1,0 +1,17 @@
+LIMS job 26-11-0412   Assay of ibuprofen API by 1H qNMR
+Lot:                IBU-2611-A
+Analyte:            Ibuprofen, (RS)-2-(4-isobutylphenyl)propanoic acid
+                    C13H18O2, M = 206.28 g/mol
+Internal standard:  Maleic acid, certified reference material (see crm_certificate.txt)
+                    C4H4O4, M = 116.07 g/mol
+Solvent:            DMSO-d6 (99.9 atom % D), 0.70 mL, 5 mm tube
+
+Microbalance printout (readability 0.01 mg), weighed into the same vial:
+  ------------------------------------------
+  24.11.2026 15:52   TARE          0.00 mg
+  24.11.2026 15:53   IS  net      10.27 mg
+  24.11.2026 15:55   TARE          0.00 mg
+  24.11.2026 15:57   SMP net      30.61 mg
+  ------------------------------------------
+
+Acquisition: Bruker 400 MHz, 298 K, zg (90 deg pulse), see dataset IBU-2611-A/10.

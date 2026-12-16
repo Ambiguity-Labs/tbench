@@ -1,0 +1,2 @@
+Code  Long.   cos      sin    Name
+X74 289.384200.862811+0.504512 Client Remote Observatory, 0.6-m f/3.8

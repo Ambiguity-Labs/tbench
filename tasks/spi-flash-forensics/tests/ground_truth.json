@@ -1,0 +1,48 @@
+{
+  "jedec_id": "EF4014",
+  "capacity_bytes": 1048576,
+  "known_ranges": [
+    [
+      0,
+      16384
+    ],
+    [
+      65536,
+      98304
+    ],
+    [
+      983040,
+      987136
+    ],
+    [
+      1044480,
+      1044736
+    ]
+  ],
+  "expected_image_sha256": "52078fe923960376df7d5cba3d11460707d04907a24bcd0ae39d16bdce631149",
+  "app_version": "v2.7.13-rc2",
+  "app_crc_ok": true,
+  "bootloader_crc_ok": true,
+  "boot_counter_bytes_hex": "000007ff",
+  "config_record_hex": "6465666768696a6b6c6d6e6f707172734346472115000000dec0175a07000100",
+  "chip_log": [
+    [
+      "program",
+      1044498,
+      2
+    ],
+    [
+      "program-ignored",
+      983296
+    ],
+    [
+      "erase",
+      983040
+    ],
+    [
+      "program",
+      983280,
+      32
+    ]
+  ]
+}
